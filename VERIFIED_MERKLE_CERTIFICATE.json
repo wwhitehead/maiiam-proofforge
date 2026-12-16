@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "proofforge.merkle.v1",
+  "architectAttribution": "Weslyn Whitehead — Creator & Chief Architect, MaiiaM OS & .weslyn",
+  "kernelName": "pf_kuramoto_lorentzian_gate",
+  "proseSpecSha256": "51edf58ba26b92d385530134bc0b9ff685aae11ff9fed5c95b626d2bbfb235da",
+  "leanTheoremSha256": "2926b6fd5070a4d6d4c2b8236f7b52fda575cfebbd13e77ba71c3b51eafa43bc",
+  "stage1Passed": true,
+  "zeroUlpBitExact": true,
+  "vectorsVerified": 4112,
+  "oraclesExecuted": [
+    "typescript_f32",
+    "webassembly_v8_jit",
+    "vortex_vm_yarb",
+    "clang_cpp23_arm64_native",
+    "rustc_arm64_native",
+    "dawn_metal_wgsl_gpu"
+  ],
+  "leaves": [
+    {
+      "label": "prose_spec",
+      "sha256": "51edf58ba26b92d385530134bc0b9ff685aae11ff9fed5c95b626d2bbfb235da"
+    },
+    {
+      "label": "lean4_statement",
+      "sha256": "2926b6fd5070a4d6d4c2b8236f7b52fda575cfebbd13e77ba71c3b51eafa43bc"
+    },
+    {
+      "label": "stage1_verdict",
+      "sha256": "71ab712805c26513a78219bdb18470e07a4adfab61b8c20a367c31af462e919e"
+    },
+    {
+      "label": "target:ts",
+      "sha256": "7beb825eaa5991233da704c1012c2610cd77cbea83612b9bd0af676ea7fbff7d"
+    },
+    {
+      "label": "target:wasm-wat",
+      "sha256": "8c4f5eaf16ec29ed6ce34e16b7a3188731e57e465ecf8e5a8b6687597472a542"
+    },
+    {
+      "label": "target:rust",
+      "sha256": "e259b0b4ec85209e4c8fa968d36e465c1ddecca7ca4862e891725af09951ebb5"
+    },
+    {
+      "label": "target:cpp",
+      "sha256": "98d2d072f53ff59fcb6bd9700789c166c49ecfa9f18260d1c5001799d2c175dd"
+    },
+    {
+      "label": "target:wgsl",
+      "sha256": "0e5d7e378a3c48f819b0de63f30526206d194e3421d93f7b8bdc8e63ecc4f288"
+    },
+    {
+      "label": "target:ace-mil",
+      "sha256": "7cafafd15c5c0ebf4d8781dd5bbcba273ff72c6a6581659887d8d284c2676a99"
+    },
+    {
+      "label": "target:yare",
+      "sha256": "d0a51eba7635c676ec16efd33b38dcbfe75ffc34b6bc8ab6e57bdb0c7297532f"
+    },
+    {
+      "label": "target:chromium-ipc",
+      "sha256": "ed6426a57e26a9b129ee0a593dee27e7eaabed69cebe427e8697fabc806c0601"
+    },
+    {
+      "label": "target:wasm-binary",
+      "sha256": "d8bc97b83b905920116d9e85ea831024e2211310fa20de5d2cea57f6c02c9487"
+    },
+    {
+      "label": "target:lean4",
+      "sha256": "469816a6be4ebbcefdb54b3be0c77607e291cafca50fad960fd4c4f2214fc555"
+    },
+    {
+      "label": "zero_ulp_verdict",
+      "sha256": "474a8051423a985b4658ddc06e0b9da60b0f455898dfaf053f33fb754e9770b5"
+    }
+  ],
+  "merkleRootSha256": "4bedda58699b0fa4419b7737b723e4e96d7198cae1453b2f93c33a78b145f270",
+  "rootVerified": true,
+  "measuredMs": 2294.66
+}

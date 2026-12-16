@@ -1,0 +1,56 @@
+Business Source License 1.1 (BSL-1.1) with Appendix B Commercial & Anti-Circumvention Terms
+
+Licensor:             Weslyn Whitehead Jr. / AsAManThinks Research ("Licensor")
+Licensed Work:        MaiiaM ProofForge (@maiiam/proofforge), .weslyn Polyglot Lowering Engine,
+                      FT-U01 Kuramoto Prover Booster, Vortex-VM YARB, and WGSL Soft-Float Kernels
+                      Copyright (c) 2026 Weslyn Whitehead Jr. / AsAManThinks Research. All Rights Reserved.
+                      Patents Pending: USPTO #64/040,504; #64/040,509; #64/040,513.
+Additional Use Grant: Non-production evaluation and personal academic research on a single workstation,
+                      strictly subject to the Appendix B Restrictions below. Commercial production use,
+                      hosted SaaS/API/MCP offering, quant fund / enterprise CI deployment, or multi-seat
+                      use requires a paid Commercial Enterprise License from AsAManThinks Research
+                      (contact: weslyn@asamanthinks.com).
+Change Date:          2030-12-15
+Change License:       Apache License, Version 2.0 (excluding trademarks, weights, and Appendix B
+                      cryptographic keys / trade-secret server modules not distributed herein).
+
+====================================================================================================
+STANDARD BSL-1.1 TERMS
+====================================================================================================
+Terms — The Licensor hereby grants you the right to copy, modify, create derivative works,
+redistribute, and make non-production use of the Licensed Work solely within the scope of the
+Additional Use Grant above and subject to Appendix B below.
+
+Notices — You must retain all copyright, patent-pending, attribution, and WP-07 provenance notices
+(`AAMT·WP07·HOPFIELD·WJ·USPTO-64040504-64040509-64040513·BSL11`) intact in all copies and outputs.
+
+Disclaimer — THE LICENSED WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE, AND NONINFRINGEMENT.
+
+====================================================================================================
+APPENDIX B — MANDATORY COMMERCIAL, ANTI-CIRCUMVENTION & ANTI-DISTILLATION RESTRICTIONS
+====================================================================================================
+1. NO REVERSE ENGINEERING OR SHADER/BYTECODE EXTRACTION:
+   You may NOT decompile, disassemble, unseal, extract, or translate `.aamt` encrypted containers,
+   stripped `.yarb` bytecode, `.wasm` binaries, or `.weslyn` / WebGPU WGSL / Apple Metal / MIL
+   compute shaders, nor build a competing verifier, compiler, or runtime derived therefrom.
+
+2. DMCA § 1201 TECHNOLOGICAL PROTECTION MEASURES (17 U.S.C. § 1201):
+   Enterprise `.aamt` containers and leased binaries are protected by AES-256-GCM authenticated
+   encryption, HKDF-SHA-384 key trees, and Ed25519 signed customer leases. Any attempt to bypass,
+   spoof, tamper with, or circumvent these cryptographic locks constitutes an unlawful circumvention
+   of an Effective Technological Protection Measure under 17 U.S.C. § 1201.
+
+3. DMCA § 1202 COPYRIGHT MANAGEMENT INFORMATION & FORENSIC WATERMARKS (17 U.S.C. § 1202):
+   All source files, compiled `.wasm`/`.yarb` binaries, lowered shaders, and numeric buffers embed
+   Copyright Management Information (CMI), WP-07 Hopfield Attractor signatures, SHA-384 Merkle
+   provenance seals, and per-customer 32-bit FNV-1a + Hamming(12,8) SECDED / 2-LSB QIM watermarks.
+   Removing, altering, or stripping any CMI header or forensic watermark is strictly prohibited and
+   carries statutory penalties of $2,500 to $25,000 per violation under 17 U.S.C. § 1202.
+
+4. STRICT NO-AI-TRAINING & ANTI-DISTILLATION COVENANT:
+   You may NOT use the Licensed Work, its source code, shaders, API/MCP responses, counterexample
+   traces, or Compile-Gated DPO (`CG-DPO`) outputs to train, fine-tune, distill, evaluate-scrape, or
+   align any machine learning model, automated theorem prover, or code generation system without an
+   explicit written AI-Training License from AsAManThinks Research.

@@ -1,0 +1,40 @@
+# MaiiaM ProofForge & AsAManThinks Research — Anti-Scraping & No-AI-Training Policy
+# Copyright (c) 2026 Weslyn Whitehead Jr. / AsAManThinks Research. All Rights Reserved.
+# EU DSM Directive 2019/790 Art. 4(3) TDM Opt-Out & 17 U.S.C. 1202 Notice
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ChatGPT-User
+Disallow: /
+
+User-agent: OAI-SearchBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: Meta-ExternalAgent
+Disallow: /
+
+User-agent: PerplexityBot
+Disallow: /
+
+User-agent: *
+Disallow: /mcp
+Disallow: /rpc
