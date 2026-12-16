@@ -1,6 +1,11 @@
 {
   "name": "maiiam-proofforge",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "os": [
+    "darwin",
+    "linux",
+    "win32"
+  ],
   "description": "MaiiaM ProofForge — Remote MCP Connector for Formal Lean 4 Spec Auditing, Kuramoto Prover Boosting & .weslyn 6-Oracle 0-ULP Silicon Certification (Weslyn Whitehead Jr. / AsAManThinks Research)",
   "type": "module",
   "author": {

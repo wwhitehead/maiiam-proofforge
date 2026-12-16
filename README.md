@@ -11,9 +11,11 @@ Zero-dependency Model Context Protocol (MCP) stdio-to-HTTPS connector bridging *
 
 ---
 
-## Quick Start (Claude Code, Cursor & Antigravity IDE)
+## Quick Start — macOS, Linux & Windows (Claude Code, Cursor & Antigravity IDE)
 
-### Claude Code
+Supported natively on **macOS** (`arm64` / `x64`), **Linux** (`x86_64` / `aarch64` / WSL2), and **Windows 10/11** (`PowerShell`, `cmd.exe`, Node.js >= 20).
+
+### 1. Claude Code (macOS & Linux)
 ```bash
 claude mcp add maiiam-proofforge \
   -e PROOFFORGE_API_KEY="pfk_your_key" \
@@ -21,7 +23,12 @@ claude mcp add maiiam-proofforge \
   -- npx -y maiiam-proofforge
 ```
 
-### Cursor / Antigravity IDE (`mcp.json`)
+### 2. Claude Code (Windows PowerShell / Command Prompt)
+```powershell
+claude mcp add maiiam-proofforge -e PROOFFORGE_API_KEY="pfk_your_key" -e PROOFFORGE_ACCEPT_TOS="MaiiaM-DTSA-AntiDistillation-ToS-v1.0" -- cmd /c npx -y maiiam-proofforge
+```
+
+### 3. Cursor / Antigravity IDE (`mcp.json` — macOS & Linux)
 ```json
 {
   "mcpServers": {
@@ -29,7 +36,25 @@ claude mcp add maiiam-proofforge \
       "command": "npx",
       "args": ["-y", "maiiam-proofforge"],
       "env": {
-        "PROOFFORGE_REMOTE_URL": "https://api.asamanthinks.com/v1/proofforge/mcp",
+        "PROOFFORGE_REMOTE_URL": "https://proofforge.asamanthinks.com/mcp",
+        "PROOFFORGE_API_KEY": "pfk_your_key",
+        "PROOFFORGE_ACCEPT_TOS": "MaiiaM-DTSA-AntiDistillation-ToS-v1.0"
+      }
+    }
+  }
+}
+```
+
+### 4. Cursor / Antigravity IDE (`mcp.json` — Native Windows)
+On native Windows (outside WSL2), wrap `npx` with `cmd /c` so stdio JSON-RPC pipes spawn cleanly without `.cmd` batch shim errors:
+```json
+{
+  "mcpServers": {
+    "maiiam-proofforge": {
+      "command": "cmd",
+      "args": ["/c", "npx", "-y", "maiiam-proofforge"],
+      "env": {
+        "PROOFFORGE_REMOTE_URL": "https://proofforge.asamanthinks.com/mcp",
         "PROOFFORGE_API_KEY": "pfk_your_key",
         "PROOFFORGE_ACCEPT_TOS": "MaiiaM-DTSA-AntiDistillation-ToS-v1.0"
       }
